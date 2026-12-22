@@ -24,4 +24,8 @@ A página reúne a apresentação e os projetos selecionados. Use **Código** em
 **1. Portfólio servido pelo PHP**
 
 ![Portfólio servido pelo PHP](docs/fluxo/1.png)
+
+**2. Visualização em tela de celular**
+
+<img src="docs/fluxo/2.png" width="390" alt="Visualização em tela de celular">
 <!-- /fluxo -->
